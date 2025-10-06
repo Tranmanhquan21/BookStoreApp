@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.AddBookActivity" />
+        <activity android:name=".ui.DashboardActivity"/>
+        <activity android:name=".ui.BookDetailActivity"/>
+        <activity android:name=".ui.EditBookActivity"/>
+        <activity android:name=".ui.CheckoutActivity"/>
+        <activity android:name=".ui.MainActivity"/>
+        <activity android:name=".ui.RegisterActivity"/>
+        <activity android:name=".ui.SettingsActivity"/>
+        <activity android:name=".ui.ProductByCategoryActivity" />
+        <activity android:name=".ui.FlashSaleActivity"/>
+        <activity android:name=".ui.SachMoiActivity" />
+        <activity android:name=".ui.MangaActivity" />
+        <activity android:name=".ui.ReportActivity" />
+        <activity android:name=".ui.UserDetailActivity" />
+        <activity android:name=".ui.ForgotPasswordActivity" />
+        <activity android:name=".ui.LoginHistoryActivity" />
+    </application>
+
+</manifest>

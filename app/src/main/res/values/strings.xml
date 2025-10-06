@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">BookStore</string>
+
+    <!-- thêm mới -->
+    <string name="edit">Sửa</string>
+    <string name="delete">Xóa</string>
+
+
+    <string name="navigation_drawer_open">Mở menu</string>
+    <string name="navigation_drawer_close">Đóng menu</string>
+
+    <string-array name="spUserFilterType">
+        <item>Theo tháng (năm hiện tại)</item>
+        <item>Theo năm</item>
+        <item>Theo khoảng ngày</item>
+    </string-array>
+
+    <string-array name="spSalesFilterType">
+        <item>Tất cả sản phẩm</item>
+        <item>Theo tháng</item>
+        <item>Theo khoảng ngày</item>
+    </string-array>
+
+</resources>

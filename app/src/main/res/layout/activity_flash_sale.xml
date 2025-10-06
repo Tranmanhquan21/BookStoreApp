@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:paddingBottom="8dp">
+
+    <!-- 🔹 Thanh tiêu đề -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@android:color/white"
+        android:elevation="4dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+
+        <ImageButton
+            android:id="@+id/btnBackFlashSale"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_back"
+            app:tint="@android:color/black"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:id="@+id/tvTitleFlashSale"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="🔥 Flash Sale"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="@android:color/black" />
+
+        <!-- Nút trống để cân đối 2 bên -->
+        <View
+            android:layout_width="40dp"
+            android:layout_height="40dp" />
+    </LinearLayout>
+
+    <!-- 🔹 Countdown -->
+    <TextView
+        android:id="@+id/tvFlashSaleCountdown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="01:00:00"
+        android:textColor="@android:color/holo_red_dark"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:background="#FFF9C4"
+        android:padding="10dp"
+        android:elevation="2dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="4dp" />
+
+    <!-- 🔹 RecyclerView danh sách Flash Sale -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewFlashSale"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:paddingBottom="16dp"
+        android:overScrollMode="never"
+        android:scrollbars="none"
+        android:clipToPadding="false"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp" />
+
+</LinearLayout>
